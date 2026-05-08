@@ -1,3 +1,7 @@
+# Elizabeth Abay Zewdie
+# UGR/3071/16
+# SECTION 2
+
 # Maze Generator & Solver
 
 A Python-based graphical application that demonstrates procedural maze generation using a Depth-First Search (DFS)  and an automated pathfinding solver using Backtracking.
