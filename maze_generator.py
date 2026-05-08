@@ -1,6 +1,19 @@
 import pygame
 import random
 
+ROWS = 20
+COLUMNS = 20
+CELL_SIZE = 30
+OFFSET = 40  # means how much the board will be set from the corner
+WIDTH = COLUMNS * CELL_SIZE + OFFSET * 2
+HEIGHT = ROWS * CELL_SIZE + OFFSET * 2
+
+
+COLOR_BG = (20, 20, 20)
+COLOR_WALL = (255, 255, 255)
+COLOR_GEN = (0, 255, 0)  # Green Dot (Generation Mouse)
+
+
 
 class MazeGenerator:
     """Logic Class: Handles the 'Mouse' eating through walls."""
